@@ -1,23 +1,66 @@
 skills_list=[
     "python",
     "java",
+    "c",
+    "c++",
+    "javascript",
+    "typescript",
+    "html",
+    "css",
+    "react",
+    "angular",
+    "vue",
+    "node.js",
+    "express",
+    "fastapi",
+    "flask",
+    "django",
+
     "sql",
+    "mysql",
+    "postgresql",
+    "mongodb",
+    "sqlite",
+
+    "git",
+    "github",
+
+    "docker",
+    "kubernetes",
+
+    "aws",
+    "azure",
+    "gcp",
+
     "machine learning",
     "deep learning",
     "tensorflow",
-    "pandas",
+    "keras",
+    "pytorch",
+
     "numpy",
-    "streamlit"
+    "pandas",
+    "scikit-learn",
+
+    "streamlit",
+    "linux",
+    "rest api",
+    "api",
+    "oop",
+    "data structures",
+    "algorithms"
 ]
 
 def find_skills(text):
-    found_skills=[]
 
-    text=text.lower()
+    text = text.lower()
+
+    found = []
 
     for skill in skills_list:
         if skill in text:
-            found_skills.append(skill)
-    return found_skills    
+            found.append(skill)
+
+    return list(set(found))    
 
 

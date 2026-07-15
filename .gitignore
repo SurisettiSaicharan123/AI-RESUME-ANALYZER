@@ -1,4 +1,15 @@
 venv/
 __pycache__/
 *.pyc
+
+resume_history.db
+
 .env
+
+.idea/
+.vscode/
+
+ATS_Report.pdf
+
+create_tables.py
+test_auth.py
